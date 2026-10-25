@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astrox Studio</title>
+    <script>
+      // Same class hook the Webflow runtime sets, so the Webflow CSS behaves as in the original export.
+      (function (w, d) {
+        var n = d.documentElement, t = ' w-mod-';
+        n.className += t + 'js';
+        if ('ontouchstart' in w || (w.DocumentTouch && d instanceof DocumentTouch)) n.className += t + 'touch';
+      })(window, document);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

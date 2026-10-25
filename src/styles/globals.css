@@ -1,0 +1,10 @@
+/* Global theme entry point. Page-level Webflow styles are attached per route by PageHead. */
+:root {
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
