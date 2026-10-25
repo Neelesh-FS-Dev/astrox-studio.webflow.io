@@ -63,7 +63,7 @@ export default function BlogPage() {
             property: "og:image",
           },
           {
-            content: "Blog - Astrox Ecommerce website template",
+            content: "Blog - Astox Ecommerce website template",
             name: "twitter:title",
           },
           {
